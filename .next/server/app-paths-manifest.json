@@ -1,0 +1,8 @@
+{
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/(defaultLayout)/contact/page": "app/(defaultLayout)/contact/page.js",
+  "/(defaultLayout)/about/page": "app/(defaultLayout)/about/page.js",
+  "/home2/page": "app/home2/page.js",
+  "/(defaultLayout)/pricing/page": "app/(defaultLayout)/pricing/page.js",
+  "/(defaultLayout)/faq/page": "app/(defaultLayout)/faq/page.js"
+}
