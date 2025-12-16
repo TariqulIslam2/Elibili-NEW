@@ -1,4 +1,4 @@
-// File: E:\Riad Reviewly\Elibili\digital_marketing_agency_seo_nextjs_template_2025_12_04_04_08_23\decon-nextjs-live-file\src\app\(defaultLayout)\team\page.jsx
+// File: D:\ELIBILI\Elibili-NEW\src\app\(defaultLayout)\team\page.jsx
 import * as entry from '../../../../../src/app/(defaultLayout)/team/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -5,6 +5,7 @@ import 'bootstrap-icons/font/bootstrap-icons.css';
 import "slick-carousel/slick/slick.css";
 import "./assets/main.css";
 import './assets/responsive.css';
+import { Providers } from './providers';
 
 const kumbh_sans = Kumbh_Sans({
   subsets: ['latin'],
@@ -39,7 +40,7 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body className={`${kumbh_sans.variable} ${clashdisplay.variable}`}>
-        {children}
+        <Providers>{children}</Providers>
       </body>
     </html>
   );

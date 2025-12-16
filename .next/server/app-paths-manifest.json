@@ -1,8 +1,13 @@
 {
+  "/api/admin/users/route": "app/api/admin/users/route.js",
+  "/api/admin/roles/route": "app/api/admin/roles/route.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
-  "/(defaultLayout)/contact/page": "app/(defaultLayout)/contact/page.js",
-  "/(defaultLayout)/about/page": "app/(defaultLayout)/about/page.js",
-  "/home2/page": "app/home2/page.js",
-  "/(defaultLayout)/pricing/page": "app/(defaultLayout)/pricing/page.js",
-  "/(defaultLayout)/faq/page": "app/(defaultLayout)/faq/page.js"
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/admin/contacts/route": "app/api/admin/contacts/route.js",
+  "/(defaultLayout)/team/page": "app/(defaultLayout)/team/page.js",
+  "/(defaultLayout)/page": "app/(defaultLayout)/page.js",
+  "/admin/contacts/page": "app/admin/contacts/page.js",
+  "/admin/roles/page": "app/admin/roles/page.js",
+  "/admin/users/page": "app/admin/users/page.js",
+  "/admin/dashboard/page": "app/admin/dashboard/page.js"
 }
